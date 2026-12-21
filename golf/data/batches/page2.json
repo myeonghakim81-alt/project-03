@@ -1,0 +1,675 @@
+{
+ "page": 2,
+ "rounds": [
+  {
+   "date": "2026-06-19",
+   "course": "스카이뷰CC",
+   "score": 96,
+   "id": 1010908705
+  },
+  {
+   "date": "2026-06-20",
+   "course": "설악썬밸리CC",
+   "score": 72,
+   "id": 1011187560
+  },
+  {
+   "date": "2026-07-01",
+   "course": "후지 클래식",
+   "score": 86,
+   "id": 1013615609
+  },
+  {
+   "date": "2026-07-14",
+   "course": "에비앙CC",
+   "score": 91,
+   "id": 1016659004
+  },
+  {
+   "date": "2026-07-30",
+   "course": "용원CC",
+   "score": 75,
+   "id": 1020491447
+  },
+  {
+   "date": "2026-08-11",
+   "course": "동강시스타CC",
+   "score": 92,
+   "id": 1023526827
+  },
+  {
+   "date": "2026-08-11",
+   "course": "베뉴지CC",
+   "score": 91,
+   "id": 1023537365
+  },
+  {
+   "date": "2026-08-16",
+   "course": "세종에머슨CC",
+   "score": 87,
+   "id": 1024729839
+  },
+  {
+   "date": "2026-08-21",
+   "course": "스카이뷰CC",
+   "score": 89,
+   "id": 1025866111
+  },
+  {
+   "date": "2026-08-21",
+   "course": "동강시스타CC",
+   "score": 83,
+   "id": 1025904693
+  }
+ ],
+ "lines": [
+  {
+   "key": "2026-06-19 스카이뷰",
+   "par3": [
+    1,
+    7
+   ],
+   "par4": [
+    16,
+    20
+   ],
+   "par5": [
+    7,
+    10
+   ],
+   "on": [
+    6,
+    8,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "key": "2026-06-20",
+   "par3": [
+    0,
+    7
+   ],
+   "par4": [
+    -1,
+    15
+   ],
+   "par5": [
+    1,
+    5
+   ],
+   "on": [
+    12,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "key": "2026-07-01",
+   "par3": [
+    6,
+    8
+   ],
+   "par4": [
+    9,
+    16
+   ],
+   "par5": [
+    -1,
+    4
+   ],
+   "on": [
+    4,
+    7,
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "key": "2026-07-14",
+   "par3": [
+    3,
+    8
+   ],
+   "par4": [
+    5,
+    14
+   ],
+   "par5": [
+    11,
+    6
+   ],
+   "on": [
+    3,
+    9,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "key": "2026-07-30",
+   "par3": [
+    -1,
+    3
+   ],
+   "par4": [
+    0,
+    15
+   ],
+   "par5": [
+    4,
+    7
+   ],
+   "on": [
+    7,
+    7,
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "key": "2026-08-11 동강",
+   "par3": [
+    2,
+    8
+   ],
+   "par4": [
+    14,
+    17
+   ],
+   "par5": [
+    4,
+    7
+   ],
+   "on": [
+    5,
+    6,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "key": "2026-08-11 베뉴지",
+   "par3": [
+    7,
+    10
+   ],
+   "par4": [
+    8,
+    19
+   ],
+   "par5": [
+    4,
+    8
+   ],
+   "on": [
+    7,
+    4,
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "key": "2026-08-16",
+   "par3": [
+    2,
+    4
+   ],
+   "par4": [
+    7,
+    16
+   ],
+   "par5": [
+    6,
+    8
+   ],
+   "on": [
+    7,
+    5,
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "key": "2026-08-21 스카이뷰",
+   "par3": [
+    4,
+    10
+   ],
+   "par4": [
+    9,
+    15
+   ],
+   "par5": [
+    4,
+    7
+   ],
+   "on": [
+    9,
+    4,
+    2,
+    1,
+    2
+   ]
+  },
+  {
+   "key": "2026-08-21 동강",
+   "par3": [
+    2,
+    6
+   ],
+   "par4": [
+    9,
+    17
+   ],
+   "par5": [
+    0,
+    6
+   ],
+   "on": [
+    10,
+    1,
+    5,
+    1,
+    1
+   ]
+  }
+ ],
+ "detail": {
+  "2026-06-19 스카이뷰": {
+   "fairway_pct": 71.43,
+   "gir_pct": 33.33,
+   "parsave_pct": 14,
+   "putts": 37,
+   "driver": {
+    "avg_dist": 206.77,
+    "max_dist": 248,
+    "hook_pct": 64.28,
+    "slice_pct": 21.42,
+    "penalty_pct": 21.42,
+    "center_pct": 15.3,
+    "dist": 207,
+    "launch": 12.8,
+    "side_dev": 18.1,
+    "ball_speed": 59.9
+   },
+   "iron": {
+    "gir_shot_pct": 4,
+    "approach_pct": 72.5,
+    "side_err": 3.9,
+    "depth_err": 25.4,
+    "avg_backspin": 3496
+   },
+   "putter": {
+    "approach_pct": 83,
+    "under2m": "11/11",
+    "2to5m": "5/11",
+    "5to10m": "0/7",
+    "putt3plus": 5
+   }
+  },
+  "2026-06-20": {
+   "fairway_pct": 64.29,
+   "gir_pct": 66.67,
+   "parsave_pct": 17,
+   "putts": 27,
+   "driver": {
+    "avg_dist": 221.42,
+    "max_dist": 254.1,
+    "hook_pct": 35.71,
+    "slice_pct": 14.28,
+    "penalty_pct": 7.14,
+    "center_pct": 14.2,
+    "dist": 222,
+    "launch": 14.4,
+    "side_dev": 17.3,
+    "ball_speed": 62.3
+   },
+   "iron": {
+    "gir_shot_pct": 12,
+    "approach_pct": 84.7,
+    "side_err": 4.4,
+    "depth_err": 12.3,
+    "avg_backspin": 4339
+   },
+   "putter": {
+    "approach_pct": 91.6,
+    "under2m": "5/6",
+    "2to5m": "10/12",
+    "5to10m": "2/5",
+    "putt3plus": 1
+   }
+  },
+  "2026-07-01": {
+   "fairway_pct": 21.43,
+   "gir_pct": 22.22,
+   "parsave_pct": 29,
+   "putts": 28,
+   "driver": {
+    "avg_dist": 212.69,
+    "max_dist": 248,
+    "hook_pct": 50,
+    "slice_pct": 35.71,
+    "penalty_pct": 14.28,
+    "center_pct": 7.1,
+    "dist": 213,
+    "launch": 11.7,
+    "side_dev": 30.1,
+    "ball_speed": 63.4
+   },
+   "iron": {
+    "gir_shot_pct": 4,
+    "approach_pct": 76.1,
+    "side_err": 3.5,
+    "depth_err": 16,
+    "avg_backspin": 2840
+   },
+   "putter": {
+    "approach_pct": 88.2,
+    "under2m": "12/12",
+    "2to5m": "3/5",
+    "5to10m": "1/8",
+    "putt3plus": 0
+   }
+  },
+  "2026-07-14": {
+   "fairway_pct": 38.46,
+   "gir_pct": 16.67,
+   "parsave_pct": 20,
+   "putts": 28,
+   "driver": {
+    "avg_dist": 191.21,
+    "max_dist": 237.18,
+    "hook_pct": 61.53,
+    "slice_pct": 15.38,
+    "penalty_pct": 7.69,
+    "center_pct": 14.2,
+    "dist": 192,
+    "launch": 13.5,
+    "side_dev": 22,
+    "ball_speed": 61.3
+   },
+   "iron": {
+    "gir_shot_pct": 3,
+    "approach_pct": 70.3,
+    "side_err": 6.3,
+    "depth_err": 15.6,
+    "avg_backspin": 3260
+   },
+   "putter": {
+    "approach_pct": 93.1,
+    "under2m": "10/13",
+    "2to5m": "5/7",
+    "5to10m": "4/10",
+    "putt3plus": 0
+   }
+  },
+  "2026-07-30": {
+   "fairway_pct": 28.57,
+   "gir_pct": 27.78,
+   "parsave_pct": 54,
+   "putts": 25,
+   "driver": {
+    "avg_dist": 206.25,
+    "max_dist": 253,
+    "hook_pct": 35.71,
+    "slice_pct": 28.57,
+    "penalty_pct": 7.14,
+    "center_pct": 14.2,
+    "dist": 207,
+    "launch": 12.3,
+    "side_dev": 17.1,
+    "ball_speed": 62.7
+   },
+   "iron": {
+    "gir_shot_pct": 5,
+    "approach_pct": 80.2,
+    "side_err": 4.5,
+    "depth_err": 15.1,
+    "avg_backspin": 3728
+   },
+   "putter": {
+    "approach_pct": 91.1,
+    "under2m": "10/10",
+    "2to5m": "3/4",
+    "5to10m": "4/10",
+    "putt3plus": 0
+   }
+  },
+  "2026-08-11 동강": {
+   "fairway_pct": 42.86,
+   "gir_pct": 44.44,
+   "parsave_pct": 10,
+   "putts": 32,
+   "driver": {
+    "avg_dist": 203.13,
+    "max_dist": 237,
+    "hook_pct": 57.14,
+    "slice_pct": 28.57,
+    "penalty_pct": 35.71,
+    "center_pct": 28.5,
+    "dist": 204,
+    "launch": 13.4,
+    "side_dev": 24.1,
+    "ball_speed": 61.4
+   },
+   "iron": {
+    "gir_shot_pct": 8,
+    "approach_pct": 81.4,
+    "side_err": 6.2,
+    "depth_err": 11.2,
+    "avg_backspin": 4459
+   },
+   "putter": {
+    "approach_pct": 83.7,
+    "under2m": "13/13",
+    "2to5m": "1/8",
+    "5to10m": "3/8",
+    "putt3plus": 4
+   }
+  },
+  "2026-08-11 베뉴지": {
+   "fairway_pct": 42.86,
+   "gir_pct": 33.33,
+   "parsave_pct": 17,
+   "putts": 37,
+   "driver": {
+    "avg_dist": 220.54,
+    "max_dist": 274,
+    "hook_pct": 57.14,
+    "slice_pct": 35.71,
+    "penalty_pct": 28.57,
+    "center_pct": 21.4,
+    "dist": 221,
+    "launch": 14.9,
+    "side_dev": 24.6,
+    "ball_speed": 62.7
+   },
+   "iron": {
+    "gir_shot_pct": 6,
+    "approach_pct": 80.5,
+    "side_err": 7.6,
+    "depth_err": 10.1,
+    "avg_backspin": 4255
+   },
+   "putter": {
+    "approach_pct": 88.3,
+    "under2m": "13/13",
+    "2to5m": "2/7",
+    "5to10m": "1/9",
+    "putt3plus": 3
+   }
+  },
+  "2026-08-16": {
+   "fairway_pct": 57.14,
+   "gir_pct": 16.67,
+   "parsave_pct": 40,
+   "putts": 28,
+   "driver": {
+    "avg_dist": 208.76,
+    "max_dist": 255,
+    "hook_pct": 21.42,
+    "slice_pct": 28.57,
+    "penalty_pct": 14.28,
+    "center_pct": 21.4,
+    "dist": 209,
+    "launch": 9.2,
+    "side_dev": 14.4,
+    "ball_speed": 60.5
+   },
+   "iron": {
+    "gir_shot_pct": 3,
+    "approach_pct": 81.2,
+    "side_err": 4.8,
+    "depth_err": 16.3,
+    "avg_backspin": 3483
+   },
+   "putter": {
+    "approach_pct": 90.7,
+    "under2m": "10/10",
+    "2to5m": "7/8",
+    "5to10m": "0/6",
+    "putt3plus": 2
+   }
+  },
+  "2026-08-21 스카이뷰": {
+   "fairway_pct": 57.14,
+   "gir_pct": 38.89,
+   "parsave_pct": 9,
+   "putts": 32,
+   "driver": {
+    "avg_dist": 207.44,
+    "max_dist": 249,
+    "hook_pct": 92.85,
+    "slice_pct": 7.14,
+    "penalty_pct": 35.71,
+    "center_pct": 28.5,
+    "dist": 208,
+    "launch": 14.2,
+    "side_dev": 17.8,
+    "ball_speed": 59.8
+   },
+   "iron": {
+    "gir_shot_pct": 7,
+    "approach_pct": 82.5,
+    "side_err": 5.9,
+    "depth_err": 12.6,
+    "avg_backspin": 4496
+   },
+   "putter": {
+    "approach_pct": 92.7,
+    "under2m": "9/9",
+    "2to5m": "6/8",
+    "5to10m": "1/7",
+    "putt3plus": 1
+   }
+  },
+  "2026-08-21 동강": {
+   "fairway_pct": 42.86,
+   "gir_pct": 55.56,
+   "parsave_pct": 0,
+   "putts": 29,
+   "driver": {
+    "avg_dist": 184.51,
+    "max_dist": 227,
+    "hook_pct": 42.85,
+    "slice_pct": 14.28,
+    "penalty_pct": 21.42,
+    "center_pct": 7.1,
+    "dist": 185,
+    "launch": 12.5,
+    "side_dev": 14.9,
+    "ball_speed": 57.1
+   },
+   "iron": {
+    "gir_shot_pct": 10,
+    "approach_pct": 76.6,
+    "side_err": 7.5,
+    "depth_err": 20.4,
+    "avg_backspin": 4297
+   },
+   "putter": {
+    "approach_pct": 93.4,
+    "under2m": "12/12",
+    "2to5m": "3/8",
+    "5to10m": "2/5",
+    "putt3plus": 1
+   }
+  }
+ },
+ "monthly": {
+  "2026-01": {
+   "rounds": 1,
+   "strokes": 83,
+   "out": 37,
+   "in": 46,
+   "birdie": 1,
+   "par": 9,
+   "bogey": 5,
+   "double": 0,
+   "triple": 2,
+   "other": 0,
+   "putts": 33,
+   "putt1": 4,
+   "putt2": 10,
+   "putt3plus": 3
+  },
+  "2026-06": {
+   "rounds": 5,
+   "strokes": 431,
+   "out": 213,
+   "in": 218,
+   "birdie": 13,
+   "par": 23,
+   "bogey": 35,
+   "double": 12,
+   "triple": 2,
+   "other": 5,
+   "putts": 164,
+   "putt1": 26,
+   "putt2": 44,
+   "putt3plus": 16
+  },
+  "2026-07": {
+   "rounds": 3,
+   "strokes": 252,
+   "out": 118,
+   "in": 134,
+   "birdie": 9,
+   "par": 17,
+   "bogey": 16,
+   "double": 9,
+   "triple": 0,
+   "other": 3,
+   "putts": 81,
+   "putt1": 22,
+   "putt2": 28,
+   "putt3plus": 1
+  },
+  "2026-08": {
+   "rounds": 5,
+   "strokes": 442,
+   "out": 215,
+   "in": 227,
+   "birdie": 13,
+   "par": 26,
+   "bogey": 23,
+   "double": 15,
+   "triple": 0,
+   "other": 13,
+   "putts": 158,
+   "putt1": 27,
+   "putt2": 49,
+   "putt3plus": 11
+  }
+ }
+}
