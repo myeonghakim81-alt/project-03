@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>골프 전 구간 비교 보고서</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f7f4;color:#1c2a1c}
+main{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+.card{background:#fff;border:1px solid #dce5dc;border-radius:14px;padding:18px;margin-bottom:14px}
+h1{font-size:24px;margin:0 0 8px} h2{font-size:17px;margin:0 0 10px}
+.muted{color:#5a6b5a;font-size:13px;line-height:1.6}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid #e4ece4;text-align:right}
+th:first-child,td:first-child{text-align:left}
+.bar{display:flex;align-items:center;gap:8px;font-size:12px;margin:4px 0}
+.track{flex:1;height:12px;background:#e7efe7;border-radius:6px;overflow:hidden}
+.fill{height:100%;background:#2e7d4f}
+</style>
+</head>
+<body>
+<main>
+<section class="card">
+<h1>골프 전 구간 비교 보고서</h1>
+<p class="muted">골프존 250라운드(2022-08-05 ~ 2026-12-15) 전체 기록 기준. 전체 평균 87.7타, 최저 65타, 최고 108타. 홀별 집계와 최근 30라운드 상세 지표 수집이 끝나면 클럽별·샷 순서별 비교가 이 페이지에 채워집니다.</p>
+</section>
+<section class="card">
+<h2>연도별 평균 타수</h2>
+<table>
+<tr><th>연도</th><th>라운드</th><th>평균</th><th>최고</th><th>최악</th><th>표준편차</th></tr>
+<tr><td>2022</td><td>30</td><td>88.8</td><td>84</td><td>108</td><td>4.2</td></tr>
+<tr><td>2023</td><td>76</td><td>90.8</td><td>83</td><td>100</td><td>3.6</td></tr>
+<tr><td>2024</td><td>58</td><td>88.1</td><td>74</td><td>99</td><td>5.1</td></tr>
+<tr><td>2025</td><td>62</td><td>83.6</td><td>69</td><td>100</td><td>7.3</td></tr>
+<tr><td>2026</td><td>24</td><td>86.1</td><td>65</td><td>96</td><td>7.2</td></tr>
+</table>
+<p class="muted">2025년에 확실히 좋아졌다가 2026년에 다시 올라간 흐름. 원인은 상세 지표로 좁힙니다.</p>
+</section>
+<section class="card">
+<h2>클럽별 비교 (수집 중)</h2>
+<p class="muted">드라이버 / 아이언(우드·유틸 포함) / 웨지(숏게임 지표) / 퍼터 — 비거리·방향성·정확도의 시기별 변화.</p>
+</section>
+<section class="card">
+<h2>샷 순서별 비교 (수집 중)</h2>
+<p class="muted">티샷 / 2nd 샷 / 3rd 이후 / 퍼팅 — 단계별 타수 손실. 홀별 온/퍼트 기록으로 계산합니다.</p>
+</section>
+<section class="card">
+<h2>데이터 한계</h2>
+<p class="muted">골프존 상세분석·샷분석은 최근 30경기까지만 제공됩니다. 웨지는 샷분석에서 분리되지 않아 어프로치·파세이브·온 기록으로 숏게임 지표를 구성합니다.</p>
+</section>
+</main>
+</body>
+</html>
